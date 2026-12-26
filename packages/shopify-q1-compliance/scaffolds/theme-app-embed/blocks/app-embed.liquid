@@ -1,0 +1,35 @@
+{% comment %}
+  Minimal Theme App Embed replacement for deprecated Online Store Script Tags (shutdown: 2027-03-01).
+  IMPORTANT: Merchants MUST manually enable this embed inside:
+    Online Store -> Themes -> Customize -> App embeds
+  Shopify provides no Admin API to auto-enable a Theme App Embed.
+{% endcomment %}
+
+{% if block.settings.enabled %}
+  <script
+    src="{{ 'app-embed.js' | asset_url }}"
+    defer
+    data-shop="{{ shop.permanent_domain | escape }}"
+    data-api-endpoint="{{ block.settings.api_endpoint | escape }}"
+  ></script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Q1 2027 App Embed",
+  "target": "body",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enabled",
+      "label": "Enable storefront widget",
+      "default": true
+    },
+    {
+      "type": "url",
+      "id": "api_endpoint",
+      "label": "Optional backend endpoint"
+    }
+  ]
+}
+{% endschema %}

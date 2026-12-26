@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Demo Store</title>
+    <script>
+      (function () {
+        function asyncLoad() {
+          var urls = [
+            "https:\/\/cdn.judge.me\/shopify_v2\/widget.js?shop=demo-store.myshopify.com",
+            "https:\/\/connect.facebook.net\/en_US\/fbevents.js",
+            "https:\/\/www.googletagmanager.com\/gtag\/js?id=G-DEMO1234",
+            "//static.intercomcdn.com/intercom.js",
+            "https:\/\/app.unknown-vendor.example\/legacy-widget.js?shop=demo-store.myshopify.com"
+          ];
+          for (var i = 0; i < urls.length; i++) {
+            var s = document.createElement('script');
+            s.type = 'text/javascript';
+            s.async = true;
+            s.src = urls[i];
+            var x = document.getElementsByTagName('script')[0];
+            x.parentNode.insertBefore(s, x);
+          }
+        }
+        window.addEventListener('load', asyncLoad, false);
+      })();
+    </script>
+    <script src="https://cdn.example-pixel.com/shopify_script_tag.js?shop=demo-store.myshopify.com" async></script>
+    <script>
+      window.webPixelsManager = { ready: true };
+    </script>
+  </head>
+  <body>Hello Storefront</body>
+</html>

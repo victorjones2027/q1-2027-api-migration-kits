@@ -1,0 +1,26 @@
+{
+  "name": "@q1-2027-migration-kits/openai-audio-adapter",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 22 TypeScript compatibility layer for OpenAI Q1 2027 audio API shutdowns (tts-1/tts-1-hd/gpt-4o-mini-tts on 2027-01-06; whisper-1/gpt-4o-transcribe*/translations on 2027-02-26).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "openai-audio-check": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./deprecations": "./src/deprecations.ts",
+    "./resilience": "./src/resilience.ts",
+    "./speech": "./src/speech-adapter.ts",
+    "./transcription": "./src/transcription-adapter.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "cli": "node --experimental-strip-types src/cli.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@q1-2027-migration-kits/shopify-q1-compliance",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 22 TypeScript toolkit for Shopify Q1 2027 compliance: Expiring Offline Access Tokens (2027-01-01) and Online Store Script Tags deprecation (2027-03-01).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "shopify-q1-scan": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./token-migration": "./src/token-migration.ts",
+    "./token-manager": "./src/token-manager.ts",
+    "./token-store": "./src/token-store.ts",
+    "./script-tag-detector": "./src/script-tag-detector.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "cli": "node --experimental-strip-types src/cli.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

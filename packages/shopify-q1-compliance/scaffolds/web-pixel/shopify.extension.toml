@@ -1,0 +1,21 @@
+type = "web_pixel_extension"
+name = "q1-2027-web-pixel"
+handle = "q1-2027-web-pixel"
+runtime_context = "strict"
+
+[customer_privacy]
+analytics = true
+marketing = false
+preferences = false
+sale_of_data = "disabled"
+
+[settings]
+type = "object"
+
+[settings.fields.endpoint_url]
+name = "Event ingestion URL"
+description = "HTTPS endpoint that receives normalized storefront pixel events."
+type = "single_line_text_field"
+validations = [
+  { name = "min", value = "8" }
+]

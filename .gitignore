@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+out/
+data/
+docs/outreach-targets.md
