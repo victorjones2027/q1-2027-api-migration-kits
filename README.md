@@ -75,13 +75,15 @@ Covered suites:
 
 Need this wired directly into your production repo before the Q1 2027 cutoffs without spending days chasing token races, ScriptTag loaders, or subtitle/diarization regressions?
 
-| Package | Scope | Price (USD) | Turnaround |
-| --- | --- | --- | --- |
-| **Shopify Q1 Compliance PR** | Expiring offline token exchange + locked `refresh_token` rotation + SQLite/D1 migration + `reauth_required` handling, and/or ScriptTag → Theme App Embed / Web Pixel scaffold + automated tests | **$249 – $499** | 48–72h |
-| **OpenAI Audio Adapter PR** | Legacy `/v1/audio/speech` (`tts-1`, `tts-1-hd`, `gpt-4o-mini-tts`) and/or `whisper-1` / `/v1/audio/translations` migration onto Realtime or compatible provider with retry/rate-limit & schema parity tests | **$199 – $349** | 48–72h |
+| Package | Scope | Price (USD) | Turnaround | Checkout |
+| --- | --- | --- | --- | --- |
+| **Production Setup Pack & Priority Support** | Deployment checklist, config review & same-day async Q&A | **$49** | Same day | [Pay via Creem →](https://www.creem.io/product/prod_wruZuMHHoLCgZgMmSAb58) |
+| **Done-For-You Migration Sprint (Async PR)** | Adapter wiring, automated tests & rollback runbook | **$149** | 72h | [Pay via Creem →](https://www.creem.io/product/prod_5aRRJnZCU4jIUqDwNRQKH) |
+| **Shopify Q1 Compliance PR (Full)** | Expiring offline token exchange + locked `refresh_token` rotation + SQLite/D1 migration + `reauth_required` handling, and/or ScriptTag → Theme App Embed / Web Pixel scaffold + automated tests | **$249 – $499** | 48–72h | Email invoice |
+| **OpenAI Audio Adapter PR (Full)** | Legacy `/v1/audio/speech` (`tts-1`, `tts-1-hd`, `gpt-4o-mini-tts`) and/or `whisper-1` / `/v1/audio/translations` migration onto Realtime or compatible provider with retry/rate-limit & schema parity tests | **$199 – $349** | 48–72h | Email invoice |
 
 - **100% async pull-request delivery** — zero live calls, zero video meetings, zero ongoing retainers.
-- **Payment methods (USD fiat only):** PayPal Invoice · Payoneer · Upwork Direct Contracts.
+- **Payment methods (USD fiat only):** Creem Instant Checkout (cards / Apple Pay / Google Pay) · PayPal Invoice · Payoneer · Upwork Direct Contracts.
 - **Contact:** [victorjones2027@gmail.com](mailto:victorjones2027@gmail.com) — subject: `Q1 2027 Migration PR - <repo or app name>`
 
 ## Security
